@@ -29,7 +29,7 @@ $ whoami --verbose
   github    40 repos publicos · activo desde 2020
 ```
 
-Me interesa la parte de un proyecto que casi nadie mira: el retry, el índice, el esquema que no miente, el test que falla antes del merge. Trabajo en la frontera entre un modelo y el sistema que lo rodea, donde los servicios tienen que degradarse bien y la criptografía tiene que servir de algo más que de ejemplo en un curso.
+Me interesa la parte de un proyecto que casi nadie mira: el retry... Trabajo en la frontera entre un modelo y el sistema que lo rodea, donde los servicios tienen que degradarse bien y la criptografía tiene que servir de algo más que de ejemplo en un curso.
 
 <table>
 <tr>
